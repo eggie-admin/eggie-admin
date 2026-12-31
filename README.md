@@ -2,7 +2,7 @@
 
 **AI agent training & evaluation · agent-workflow and skills design · human-centered systems.**
 
-That is the business line. Pirate Daddy Studios, Inc. (Canton, Michigan) builds technology and art for the people the industry designs past: disabled users, isolated people, people awake and struggling at 3 AM. Everything below is public — don't take this page's word for anything. **Go look for yourself.**
+That is the business line. Pirate Daddy Studios, Inc. (Canton, Michigan) is an incorporated studio, and it is actively seeking bug bounty partnership deals — security is the founder's original lane, decades deep. It builds technology and art for the people the industry designs past: disabled users, isolated people, people awake and struggling at 3 AM. Everything below is public — don't take this page's word for anything. **Go look for yourself.**
 
 > **Protect those who could not protect themselves — guide them, and nurture things to make people great.**
 
