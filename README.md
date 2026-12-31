@@ -49,7 +49,9 @@ The permissively licensed work here is meant to be built on. Colossus is MIT —
 
 ## The business
 
-Pirate Daddy Studios, Inc. — software-side partner work: exercise new devices and beta builds against real production work, debug the stack, and return thorough written documentation. Three lanes on the studio's own domains: Eggie Bagelface (human art) · Pirate Daddy Film (film/social) · Pirate Daddy Studios (games/tools).
+Pirate Daddy Studios, Inc. — software-side partner work: exercise new devices and beta builds against real production work, debug the stack, and return thorough written documentation.
+
+**Services:** copyrighted media & digital assets · character design · video production · branding · audience targeting · partnerships. Three lanes on the studio's own domains: Eggie Bagelface (human art) · Pirate Daddy Film (film/social) · Pirate Daddy Studios (games/tools).
 
 - 🏴‍☠️ Studio: https://piratedaddystudios.games
 - 🎨 Art: https://eggiebagelface.art
